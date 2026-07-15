@@ -1,0 +1,73 @@
+@define-color tubo_accent #2868a9;
+@define-color tubo_accent_hover #1f568e;
+
+.tubo-root {
+  background-color: @theme_bg_color;
+}
+
+.tubo-page {
+  padding: 20px;
+}
+
+.tubo-panel {
+  background-color: @theme_base_color;
+  border: 1px solid alpha(@theme_fg_color, 0.14);
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.tubo-title {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.tubo-section-title {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.tubo-muted {
+  color: alpha(@theme_fg_color, 0.68);
+}
+
+.tubo-error {
+  color: #b3261e;
+}
+
+.tubo-status {
+  font-weight: 600;
+  color: @tubo_accent;
+}
+
+.tubo-update {
+  background-color: alpha(@tubo_accent, 0.12);
+  border: 1px solid alpha(@tubo_accent, 0.32);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.tubo-row {
+  padding: 12px 8px;
+  border-bottom: 1px solid alpha(@theme_fg_color, 0.10);
+}
+
+.tubo-thumbnail {
+  background-color: alpha(@theme_fg_color, 0.08);
+  border-radius: 8px;
+}
+
+button.suggested-action {
+  background-image: none;
+  background-color: @tubo_accent;
+  color: #f8fafc;
+  border-color: shade(@tubo_accent, 0.88);
+}
+
+button.suggested-action:hover {
+  background-color: @tubo_accent_hover;
+}
+
+entry:focus,
+combobox:focus button {
+  border-color: @tubo_accent;
+}

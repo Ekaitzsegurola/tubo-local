@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Tubo Local
+GenericName=Descargador de vídeos
+Comment=Descarga vídeos y audio públicos directamente en tu equipo
+Exec=@EXEC@
+Icon=com.sockand.TuboLocal
+Terminal=false
+Categories=AudioVideo;
+Keywords=video;audio;descargar;youtube;playlist;
+StartupNotify=true
+StartupWMClass=com.sockand.TuboLocal
