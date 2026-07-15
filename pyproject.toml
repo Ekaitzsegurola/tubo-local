@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tubo-local"
+version = "1.0.0"
+description = "Descargador local y nativo para contenido publico de YouTube"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Tubo Local contributors"}]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: X11 Applications :: GTK",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3.10",
+  "Topic :: Multimedia :: Video",
+]
+
+[project.gui-scripts]
+tubo-local = "tubo_local.__main__:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+tubo_local = ["resources/*"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/tubo_local/app.py" = ["E402"]
+"src/tubo_local/ui.py" = ["E402"]
+"tests/test_ui_smoke.py" = ["E402"]
